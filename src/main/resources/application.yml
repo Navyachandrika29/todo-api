@@ -1,0 +1,59 @@
+spring:
+application:
+name: todo-api
+
+
+# Default: H2 in-memory (no setup required)
+datasource:
+url: jdbc:h2:mem:todos;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+driver-class-name: org.h2.Driver
+username: sa
+password: ""
+h2:
+console:
+enabled: true
+jpa:
+hibernate:
+ddl-auto: update
+show-sql: true
+properties:
+format_sql: true
+
+
+# --- Optional: MySQL profile ---
+---
+spring:
+config:
+activate:
+on-profile: mysql
+datasource:
+url: jdbc:mysql://localhost:3306/todo_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+driver-class-name: com.mysql.cj.jdbc.Driver
+username: root # <- change if different
+password: root # <- change if different
+jpa:
+hibernate:
+ddl-auto: update
+show-sql: true
+
+
+
+
+
+# IntelliJ
+  .idea/
+  *.iml
+
+
+# Build
+  /target/
+  !/.mvn/wrapper/maven-wrapper.jar
+
+
+# OS
+  .DS_Store
+  
+  
+  # Logs
+  logs/
+  *.log
