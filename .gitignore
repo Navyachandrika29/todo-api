@@ -1,38 +1,37 @@
+# --- Maven / Java ---
 target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
 
-### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
+# Logs
+logs/
+*.log
+spring.log
+
+# H2 (in case you switch to file-based DB)
+*.h2.db
+*.mv.db
+*.trace.db
+
+# --- IDEs ---
+# IntelliJ
+.idea/
 *.iml
-*.ipr
+out/
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
+# VS Code
 .vscode/
 
-### Mac OS ###
+# Eclipse (if ever opened there)
+.project
+.classpath
+.settings/
+.apt_generated
+.sts4-cache
+
+# --- OS cruft ---
 .DS_Store
+Thumbs.db
